@@ -1,0 +1,24 @@
+{
+  "name": "com.ar4khu.detective-game",
+  "version": "1.0.0",
+  "displayName": "AR Detective Game - Deevar Sarnakh-ha",
+  "description": "Interactive AR detective game for Unity AR Foundation. Includes all scripts, scene setup, and documentation for the AR4-Khu university project.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.xr.arfoundation": "5.0.7",
+    "com.unity.xr.arcore": "5.0.7",
+    "com.unity.xr.arkit": "5.0.7",
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "keywords": [
+    "AR",
+    "ARFoundation",
+    "detective",
+    "image-tracking",
+    "university-project"
+  ],
+  "author": {
+    "name": "AR4-Khu Student",
+    "email": "Djalicrt@gmail.com"
+  }
+}
